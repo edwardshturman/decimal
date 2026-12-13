@@ -1,0 +1,16 @@
+# Keep project integrations aligned with .mcp.json.
+[mcp_servers.next-devtools]
+command = "bunx"
+args = ["--no-install", "next-devtools-mcp"]
+
+[mcp_servers.vercel]
+url = "https://mcp.vercel.com/compsigh/decimal"
+
+[mcp_servers.linear]
+url = "https://mcp.linear.app/mcp"
+
+[mcp_servers.notion]
+url = "https://mcp.notion.com/mcp"
+
+[mcp_servers.neon]
+url = "https://mcp.neon.tech/mcp"
